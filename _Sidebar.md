@@ -1,5 +1,7 @@
 - [The UILib](https://github.com/wix/react-native-ui-lib/wiki)
-- [Setup](https://github.com/wix/react-native-ui-lib/wiki/SETUP)
+- Getting Started
+  - [Setup](https://github.com/wix/react-native-ui-lib/wiki/SETUP)
+  - [Usage](https://github.com/wix/react-native-ui-lib/wiki/USAGE)
 - [Style](https://github.com/wix/react-native-ui-lib/wiki/STYLE)
 - [Modifiers](https://github.com/wix/react-native-ui-lib/wiki/MODIFIERS)
 - [Assets](https://github.com/wix/react-native-ui-lib/wiki/ASSETS)
