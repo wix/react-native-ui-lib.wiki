@@ -5,4 +5,4 @@
 - [Assets](https://github.com/wix/react-native-ui-lib/wiki/ASSETS)
 - [Components](https://github.com/wix/react-native-ui-lib/wiki/COMPONENTS)
   - [Card](https://github.com/wix/react-native-ui-lib/wiki/Card)
-  - [Card](https://github.com/wix/react-native-ui-lib/wiki/MaskedInput)
+  - [MaskedInput](https://github.com/wix/react-native-ui-lib/wiki/MaskedInput)
