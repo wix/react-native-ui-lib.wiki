@@ -4,3 +4,10 @@ To run it:
 - install dependencies: `npm install`
 - start the packager: `npm start` 
 - run: `react-native run-ios` or `react-native run-android` (or within Xcode or Android Studio)
+
+## Native Dependencies
+Some of the components are using these native dependencies, they are not a requirement but will allow you to create
+better lookings apps (:
+
+* react-native-animatable
+* react-native-blur
