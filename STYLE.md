@@ -1,5 +1,3 @@
-
-# Style
 The base foundation of each UI component is its style.
 We use basic style presets to define the rules and the style guide we follow.
 
