@@ -6,6 +6,7 @@
   - [Style](https://github.com/wix/react-native-ui-lib/wiki/STYLE)
   - [Modifiers](https://github.com/wix/react-native-ui-lib/wiki/MODIFIERS)
   - [Assets](https://github.com/wix/react-native-ui-lib/wiki/ASSETS)
+  - [ThemeManager](https://github.com/wix/react-native-ui-lib/wiki/ThemeManager)
 - [Components](https://github.com/wix/react-native-ui-lib/wiki/COMPONENTS)
   - [Card](https://github.com/wix/react-native-ui-lib/wiki/Card)
   - [MaskedInput](https://github.com/wix/react-native-ui-lib/wiki/MaskedInput)
