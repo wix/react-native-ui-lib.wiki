@@ -1,1 +1,1 @@
-- [The UILib](https://github.com/wix/react-native-ui-lib/wiki)
+- [The UILib](https://github.com/wix/react-native-ui-lib/wiki/react-native-ui-lib)
