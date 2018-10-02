@@ -6,3 +6,7 @@
 - [Components](https://github.com/wix/react-native-ui-lib/wiki/COMPONENTS)
   - [Card](https://github.com/wix/react-native-ui-lib/wiki/Card)
   - [MaskedInput](https://github.com/wix/react-native-ui-lib/wiki/MaskedInput)
+  - [TagsInput](https://github.com/wix/react-native-ui-lib/wiki/TagsInput)
+- Helpers & Utils
+  - [AvatarHelper](https://github.com/wix/react-native-ui-lib/wiki/AvatarHelper)
+  - [Colors](https://github.com/wix/react-native-ui-lib/wiki/Colors)
