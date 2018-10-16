@@ -1,6 +1,9 @@
 As you probably noticed already, we translate our style presets into modifiers.
 **Modifiers** will help you create a stunning UI easily and quickly.
 
+**[!IMPORTANT]** <br>
+Make sure to use modifiers only on uilib components, some modifiers can cause issues on Android when used on React Native components.
+
 ### Align Faster
 Use our alignment props to quickly position your content without getting confused calculating all these flex rules.
 **left**, **top**, **right**, **bottom**, **row**, **center**, **centerH (Horizontal Center)**, **centerV (Vertical Center)**, **spread**
