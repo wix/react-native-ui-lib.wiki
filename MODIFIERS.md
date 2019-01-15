@@ -4,7 +4,7 @@ As you probably noticed already, we translate our style presets into modifiers.
 **[!IMPORTANT]** <br>
 Make sure to use modifiers only on uilib components, some modifiers can cause issues on Android when used on React Native components directly.
 
-### Layout
+## Layout Modifiers
 Use our alignment props to quickly position your view's content without getting confused calculating all these flex rules.
 - flex - apply `flex:1` on a view 
 - flex-[value] - When you want to control the flex value
@@ -45,7 +45,7 @@ Use our alignment props to quickly position your view's content without getting 
 ```
 <img src="https://cloud.githubusercontent.com/assets/1780255/24798566/4de91efc-1b9f-11e7-9974-e06e3daa7c63.png" width="160"/> <img src="https://cloud.githubusercontent.com/assets/1780255/24798569/50dc99a4-1b9f-11e7-8231-fbcbb139a010.png" width="160"/> <img src="https://cloud.githubusercontent.com/assets/1780255/24798571/52766d08-1b9f-11e7-95a3-b2b262e81170.png" width="160"/> <img src="https://cloud.githubusercontent.com/assets/1780255/24798572/545b7abe-1b9f-11e7-9098-409ceee6ff22.png" width="160"/> <img src="https://cloud.githubusercontent.com/assets/1780255/24798575/55e3c4f4-1b9f-11e7-998d-7986a038abb6.png" width="160"/>
 
-## Spacing
+## Spacing Modifiers
 It's always important to use your margins and paddings correctly, with modifiers it simpler to do so.
 
 - padding-[value] - will add padding to all corners (e.g. padding-30 will add 30 pt of padding)
@@ -76,7 +76,7 @@ It's always important to use your margins and paddings correctly, with modifiers
 <View margin-s5 padding-s2>...</View>
 ```
 
-### Styling
+## Styling Modifiers
 Last type of modifiers are for styling your components
 
 - [colorKey] - Controls text components' color
