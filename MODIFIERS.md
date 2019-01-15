@@ -85,6 +85,7 @@ Last type of modifiers are for styling your components
 ```
 <Text blue30>...</Text>
 <View bg-dark70>...</View>
+<TouchableOpacity bg-red30/>
 ```
 
 - [typographyKey] - Controls text components' typography
