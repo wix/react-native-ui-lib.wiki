@@ -93,8 +93,8 @@ Last type of modifiers are for styling your components
 <TextInput text80/>
 ```
 
-! all styling modifiers are based on our `Colors` & `Typography` presets. <br>
-You can load your presets and use theme as modifiers. 
+! all styling modifiers are based on our [`Colors` & `Typography` presets](https://github.com/wix/react-native-ui-lib/wiki/STYLE). <br>
+You can load your own presets and use theme as modifiers. 
 
 
 
