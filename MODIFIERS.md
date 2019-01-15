@@ -6,6 +6,10 @@ Make sure to use modifiers only on uilib components, some modifiers can cause is
 
 ### Layout
 Use our alignment props to quickly position your view's content without getting confused calculating all these flex rules.
+- flex - apply `flex:1` on a view 
+- flex-[value] - When you want to control the flex value
+- flexS - FlexShrink 
+- flexG - FlexGrow
 - left
 - top
 - right
@@ -75,20 +79,23 @@ It's always important to use your margins and paddings correctly, with modifiers
 ### Styling
 Last type of modifiers are for styling your components
 
-- **[colorKey]** (text color), **background-[colorKey]**
-`<Text pink>...</Text>`
-`<View bg-pink>...</View>`
+- [colorKey] - Controls text components' color
+-  background-[colorKey] (or bg-[colorKey]) - Background color 
 
-- **[typographyPresetKey]** (text components)
-`<Text h1>...</Text>`
-
-- **flex**, **flex-[value]**
-```jsx
-<View flex> // be default is flex=1
-  <View flex-2/>
-  <View flex-3/>
-  <View flex-4/>
-</View>
 ```
+<Text blue30>...</Text>
+<View bg-dark70>...</View>
+```
+
+- [typographyKey] - Controls text components' typography
+```
+<Text text70>...</Text>
+<TextInput text80/>
+```
+
+! all styling modifiers are based on our `Colors` & `Typography` presets. <br>
+You can load your presets and use theme as modifiers. 
+
+
 
 Check out [this example](https://github.com/wix/react-native-ui-lib#usage) where we use most of these props
