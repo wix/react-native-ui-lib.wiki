@@ -11,6 +11,6 @@
 Check out our [Docs Site](https://wix.github.io/react-native-ui-lib/docs/) for more details on the components the lib has to offer.
 
 #### Latest RN Supported Version
-RN51
+RN57
 
 
