@@ -80,7 +80,7 @@ It's always important to use your margins and paddings correctly, with modifiers
 Last type of modifiers are for styling your components
 
 - [colorKey] - Controls text components' color
--  background-[colorKey] (or bg-[colorKey]) - Background color 
+- background-[colorKey] (or bg-[colorKey]) - Background color 
 
 ```
 <Text blue30>...</Text>
@@ -93,6 +93,12 @@ Last type of modifiers are for styling your components
 <Text text70>...</Text>
 <TextInput text80/>
 ```
+
+- br[borderRadiusKey] - Set the view's border radius (e.g. `br10`, `br20`, .., `br60`)
+```
+<View br40>...</View>
+```
+
 
 ! all styling modifiers are based on our [`Colors` & `Typography` presets](https://github.com/wix/react-native-ui-lib/wiki/STYLE). <br>
 You can load your own presets and use theme as modifiers. 
