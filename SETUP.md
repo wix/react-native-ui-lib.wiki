@@ -50,7 +50,6 @@ To run it:
 Some of the components are using these native dependencies, they are not a requirement but will allow you to create
 better lookings apps (:
 
-* react-native-animatable
 * react-native-blur
 * react-native-interactable
 * react-native-text-size
