@@ -1,3 +1,7 @@
+## Install uilib
+run `npm install --save react-native-ui-lib`
+
+## Demo App
 Our demo app is located [here](https://github.com/wix/react-native-ui-lib/tree/master/demo). 
 
 To run it:
