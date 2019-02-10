@@ -53,3 +53,4 @@ better lookings apps (:
 * react-native-animatable
 * react-native-blur
 * react-native-interactable
+* react-native-text-size
