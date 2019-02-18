@@ -105,4 +105,4 @@ You can load your own presets and use them as modifiers.
 
 
 
-Check out [this example](../USAGE) where we use most of these props
+Check out [this example](./USAGE) where we use most of these props
