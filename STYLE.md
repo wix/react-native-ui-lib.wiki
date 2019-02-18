@@ -1,9 +1,9 @@
 The base foundation of each UI component is its style.
 We use basic style presets to define the rules and the style guide we follow.
 
-Our presetes includes: **Colors**, **Typography**, **Shadows**, **Border Radius** and more..
+Our presets includes: **Colors**, **Typography**, **Shadows**, **Border Radius** and more..
 
-The UILib already comes with a set of predefined constants and [presets](./src/style).
+The UILib already comes with a set of predefined constants and [presets](../tree/master/src/style).
 
 You can easily use it anywhere in your code as you would have used any other constant value, or as a component modifier.
 
