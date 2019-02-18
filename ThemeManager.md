@@ -1,4 +1,4 @@
-Use the `ThemeManager` the set default global behaviour for your app. 
+Use the `ThemeManager` to set default global behaviour for your app. 
 
 **setComponentTheme**
 
