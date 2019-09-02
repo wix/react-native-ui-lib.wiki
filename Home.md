@@ -11,6 +11,6 @@
 Check out our [Docs Site](https://z448401921.github.io/react-native-ui-lib/uilib-docs/public/) for more details on the components the lib has to offer.
 
 #### Latest RN Supported Version
-RN57
+RN59
 
 
