@@ -1,6 +1,15 @@
 ## Install uilib
 run `npm install --save react-native-ui-lib`
 
+## Install Native Dependencies (must)
+Some of the components are using these native dependencies, they are defined as peer dependencies so can install the version that suit you. 
+
+* "react-native-gesture-handler": ">=1.5.0",
+* "react-native-reanimated": ">=1.4.0",
+* "@react-native-community/blur": ">=3.4.1",
+* "react-native-interactable": ">=2.0.0"
+
+
 ## Demo App
 Our demo app is located [here](https://github.com/wix/react-native-ui-lib/tree/master/demo). 
 
@@ -9,10 +18,3 @@ To run it:
 - start the packager: `npm start` 
 - run: `react-native run-ios` or `react-native run-android` (or within Xcode or Android Studio)
 
-## Native Dependencies
-Some of the components are using these native dependencies, they are defined as peer dependencies so can install the version that suit you. 
-
-* "react-native-gesture-handler": ">=1.5.0",
-* "react-native-reanimated": ">=1.4.0",
-* "@react-native-community/blur": ">=3.4.1",
-* "react-native-interactable": ">=2.0.0"
