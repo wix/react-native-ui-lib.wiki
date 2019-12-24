@@ -2,7 +2,7 @@
 run `npm install --save react-native-ui-lib`
 
 ## Install Native Dependencies (must)
-Some of the components are using these native dependencies, they are defined as peer dependencies so can install the version that suit you. 
+Some of the components are using these native dependencies, they are defined as peer dependencies so you can install the version that suit you. 
 
 * "react-native-gesture-handler": ">=1.5.0",
 * "react-native-reanimated": ">=1.4.0",
