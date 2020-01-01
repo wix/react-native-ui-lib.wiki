@@ -8,6 +8,7 @@ Some of the components are using these native dependencies, they are defined as 
 * "react-native-reanimated": ">=1.4.0",
 * "@react-native-community/blur": ">=3.4.1",
 * "react-native-interactable": ">=2.0.0"
+* "@react-native-community/datetimepicker": "^2.1.0"
 
 
 ## Demo App
@@ -17,4 +18,3 @@ To run it:
 - install dependencies: `npm install`
 - start the packager: `npm start` 
 - run: `react-native run-ios` or `react-native run-android` (or within Xcode or Android Studio)
-
