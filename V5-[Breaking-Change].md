@@ -1,51 +1,79 @@
-### AnimatedImage
-##### props change
+# `react-native-ui-lib@5.x.x`
+
+### Presets Updates
+
+- **Typography** - Now provide a full set of typographies in all weights 
+- **Colors**
+- **Spacings** - unified both platforms to the same spacing presets (multiples of 4s)
+
+--- 
+
+### Components
+
+#### AnimatedImage
+props change:
 - `imageSource` => `source`
 - `imageStyle` => `style`
 - `testId` => `testID`
 
-### AnimatedScanner
-##### props change
+#### AnimatedScanner
+props change:
 `progress` accepts number instead of `Animated.Value`
 
-### Button
-##### props change
+#### Button
+props change:
 - `containerStyle` => `style`
 
-
-### Dialog
+#### Dialog
 Old implementation was deprecated. See new [example screen](https://github.com/wix/react-native-ui-lib/blob/master/demo/src/screens/componentScreens/DialogScreen.js)
 
-### TextInput
+#### TextInput
 Component name renamed to `TextField` and not enhanced with more form capabilities like validations.
 
-### RadioGroup
-##### props change
+#### RadioGroup
+props change:
 `value` has changed to `initialValue`
 
-### Toast
+#### Toast
 Implementation had slightly changed, please see [example screen](https://github.com/wix/react-native-ui-lib/blob/master/demo/src/screens/componentScreens/ToastsScreen.js)
 - `relative` value for `position` prop was removed
 - Blur effect is not part of the component 
 
-### TabBar
-### icons.settings
-### icons.chevronRight
-### CardItem
-### CardSection
-### ListItem
-### LoaderScreen
-### Drawer
-### newDrawer
-### Carousel
-### react-native-interactable
-### react-native-reanimated
-### react-native-gesture-handler
-### Typography
-### Colors
-### Spacings
+#### TabBar
+Implementation had slightly changed, please see [example screen](https://github.com/wix/react-native-ui-lib/blob/master/demo/src/screens/componentScreens/TabBarScreen.js)
 
-The following were removed from our library
-### MultipleShadow
-### Tour
-### Notification
+#### ListItem
+Component not supporting animation out of the box (animatable wrapper was removed)
+
+#### LoaderScreen
+Remove `animationProps`.
+
+#### Drawer
+Component implementation was completely changed and using `react-native-gesture-handler` as its base infrastructure instead of `react-native-interactable`
+Please see [example screen](https://github.com/wix/react-native-ui-lib/blob/master/demo/src/screens/interactableComponentScreens/DrawerScreen.js)
+
+#### Carousel
+Component API and implementation has changed. 
+Now supports non full-page carousel and better way of rendering Carousel children.
+
+Please refer our [Docs](https://wix.github.io/react-native-ui-lib/) to learn on the new API.
+
+--- 
+### Removed Dependencies
+- react-native-interactable
+
+### New Peer Dependencies (those should be installed separately)
+- `react-native-reanimated`
+- `react-native-gesture-handler`
+- `@react-native-community/blur`
+- `@react-native-community/datetimepicker`
+
+---
+
+### Removed components
+
+- `MultipleShadow`
+- `Tour`
+- `Notification`
+- `CardItem`
+- `CardSection`
