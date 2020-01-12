@@ -28,11 +28,12 @@ props change:
 Old implementation was deprecated. See new [example screen](https://github.com/wix/react-native-ui-lib/blob/master/demo/src/screens/componentScreens/DialogScreen.js)
 
 #### TextInput
-Component renamed to `TextField` and now enhanced with more form capabilities like validations.
+Component renamed to `TextField` and now enhanced with more form capabilities like validations. <br>
+`<TextField placeholder="Enter email" validate="email" errorMessage="Email is invalid" />`
 
 #### RadioGroup
 props change:
-`value` has changed to `initialValue`
+- `value` => `initialValue`
 
 #### Toast
 Implementation had slightly changed, please see [example screen](https://github.com/wix/react-native-ui-lib/blob/master/demo/src/screens/componentScreens/ToastsScreen.js)
