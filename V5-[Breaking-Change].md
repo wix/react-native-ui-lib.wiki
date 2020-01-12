@@ -28,7 +28,7 @@ props change:
 Old implementation was deprecated. See new [example screen](https://github.com/wix/react-native-ui-lib/blob/master/demo/src/screens/componentScreens/DialogScreen.js)
 
 #### TextInput
-Component name renamed to `TextField` and not enhanced with more form capabilities like validations.
+Component renamed to `TextField` and not enhanced with more form capabilities like validations.
 
 #### RadioGroup
 props change:
