@@ -1,5 +1,10 @@
 ## Install uilib
-run `npm install --save react-native-ui-lib`
+First, run `npm install react-native-ui-lib`
+
+And then, install **peer dependencies** 
+```
+npm i react-native-gesture-handler react-native-reanimated @react-native-community/blur @react-native-community/datetimepicker
+```
 
 ## Install Native Dependencies (must)
 Some of the components are using these native dependencies, they are defined as peer dependencies so you can install the version that suit you. 
