@@ -75,6 +75,12 @@ It's always important to use your margins and paddings correctly, with modifiers
 ```
 <View margin-s5 padding-s2>...</View>
 ```
+## Position Modifiers
+Use the position modifiers to quickly set an absolute position to your views
+- `abs` will set the absolute position on your View
+- `absL`, `absT`, `absR`, `absB` - set the absolute position and align to Left, Top, Right, Botton side accordingly
+- `absH` and `absV` - position absolute and stretch horizontally or vertically
+- `absF` will set the absolute position and fill the parent view (similar to StyleSheet.absoluteFillObject)
 
 ## Styling Modifiers
 Last type of modifiers are for styling your components
