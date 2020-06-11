@@ -19,10 +19,10 @@ Some of the components are using these native dependencies, they are defined as 
 * @react-native-community/netinfo": "^5.6.2
 
 
-## Demo App
-Our demo app is located [here](https://github.com/wix/react-native-ui-lib/tree/master/demo). 
+## Running Demo App
 
-To run it:
-- install dependencies: `npm install`
-- start the packager: `npm start` 
-- run: `react-native run-ios` or `react-native run-android` (or within Xcode or Android Studio)
+- Clone our repo
+- Install dependencies: `npm install`
+- Pod install: `cd ios && pod install`
+- Start the packager: `npm start` (from the root folder) 
+- Build the app: `react-native run-ios` or `react-native run-android` (or within Xcode or Android Studio)
