@@ -3,7 +3,7 @@ First, run `npm install react-native-ui-lib`
 
 And then, install **peer dependencies** 
 ```
-npm i react-native-gesture-handler react-native-reanimated @react-native-community/blur @react-native-community/datetimepicker @react-native-community/netinfo
+npm i react-native-gesture-handler react-native-reanimated @react-native-community/blur @react-native-community/datetimepicker @react-native-community/netinfo @react-native-community/picker
 
 cd ios && pod install
 ```
